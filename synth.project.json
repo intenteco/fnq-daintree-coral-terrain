@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "fnq-daintree-coral-terrain",
+  "domain": "biosphere",
+  "asset_kind": "terrain",
+  "work_packet": "TW-10",
+  "biome_id": "fnq-daintree-wet-tropics",
+  "entity_iri": "https://ecopunk.org/entity/landscape/fnq-daintree-coral-terrain",
+  "entry_source": "source/fnq-daintree-coral-terrain.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

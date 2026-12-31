@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/landscape/fnq-daintree-coral-terrain",
+  "@id": "https://ns.civics.au/ecopunk/entity/landscape/fnq-daintree-coral-terrain",
   "slug": "fnq-daintree-coral-terrain",
   "title": "Daintree and Coral Coast Terrain",
   "source_repo": "eco-intent",

@@ -5,7 +5,7 @@
   "asset_kind": "terrain",
   "work_packet": "TW-10",
   "biome_id": "fnq-daintree-wet-tropics",
-  "entity_iri": "https://ecopunk.org/entity/landscape/fnq-daintree-coral-terrain",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/landscape/fnq-daintree-coral-terrain",
   "entry_source": "source/fnq-daintree-coral-terrain.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

@@ -19,7 +19,7 @@
       6.5191497802734375,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2448,
     "vertex_count": 1232,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 43456,
-    "path": "\\/?/<workspace>/eco-intent\\fnq-daintree-coral-terrain/dist\\fnq-daintree-coral-terrain.10d",
-    "sha256": "b7c58ce230284155d5b5c5a1820ef9a1e2f2f7479fe1f0a793e6ba3b93964b66"
+    "bytes": 383744,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\fnq-daintree-coral-terrain\\subd\\export\\fnq-daintree-coral-terrain-pbr.10d",
+    "sha256": "5fb08ca86cca96b7bc457539b23d2977b839523c03154965c7be96efe197f33d"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 510639,
+      "bytes": 4834893,
       "camera_distance_applied": 67.79946899414062,
       "camera_distance_requested": 67.79946899414062,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "711747486e5d1bb16f3aa717dd7000732b40c50cc178f77bacc27644ae8283a2",
+      "sha256": "979040a737441a0e9892e65eda159c50d561437cf98a3c28a11890d2138a488b",
       "width": 2048
     },
     {
-      "bytes": 376788,
+      "bytes": 4795464,
       "camera_distance_applied": 67.79946899414062,
       "camera_distance_requested": 67.79946899414062,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "862e595cf6636911937a1a7e0d45fccfea1861b7157cf4c4c394013956c567f5",
+      "sha256": "cea680fc4a0bcfdc6210be1bfffb7399461df883b18cc38272a9bef99a8b0e04",
       "width": 2048
     },
     {
-      "bytes": 260628,
+      "bytes": 4777227,
       "camera_distance_applied": 67.79946899414062,
       "camera_distance_requested": 67.79946899414062,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "c114da5a5e7ba199713e705337d470be08b02f631813f8e5d3707cf180dc054c",
+      "sha256": "8ee735a896299597bfc4068a3096a2ddb6b4d5a8334384886a993c1c66283626",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "fnq-daintree-coral-terrain",
-  "inspected_by_generator": false
+  ]
 }

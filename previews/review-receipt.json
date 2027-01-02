@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 383680,
-    "path": "\\\\?\\C:\\github\\eco-intent\\fnq-daintree-coral-terrain\\dist\\fnq-daintree-coral-terrain-pbr.10d",
+    "path": "fnq-daintree-coral-terrain/dist/fnq-daintree-coral-terrain-pbr.10d",
     "sha256": "255a460d8f10390e9d3761d8423cfac85c501de65af2c0f90654031af024a341"
   },
   "textures": {
